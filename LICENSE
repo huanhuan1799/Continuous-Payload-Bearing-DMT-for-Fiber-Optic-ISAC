@@ -1,0 +1,11 @@
+Noncommercial Use Notice
+
+The MATLAB receiver, the DAS reference file and both experimental
+recordings listed below are provided for noncommercial use only.
+Commercial use of any part of these materials requires prior written
+permission from the respective rights holders.
+
+DMT_DAS_CP_RX_LOAOM_AWGBPDR1.m
+DMT_ISAC_CP_TX_R1_output/DMT_ISAC_CP_TX_R1_5200m_213blk_256MHzBW_0MHzIF_1600MSa_receiver_reference.mat
+DMT_CP_1G_600Hz_3V_5_2km_end_DAS_130mv_quad_+5db_-15db_112mA_1.csv
+DMT_CP_1G_600Hz_3V_5_2km_end_DAS_130mv_quad_+5db_-15db_112mA_2.csv
