@@ -8,7 +8,7 @@ If you use the code or data, please cite [all three papers](#references-and-bibt
 
 ## Run the DAS example
 
-Tested with **MATLAB R2025a** and **Signal Processing Toolbox**. The two raw CSV recordings will be provided separately under [Releases](https://github.com/huanhuan1799/Continuous-Payload-Bearing-DMT-for-Fiber-Optic-ISAC/releases).
+Tested with **MATLAB R2025a** and **Signal Processing Toolbox**. Download both ZIP files from [Release v1.0.0](https://github.com/huanhuan1799/Continuous-Payload-Bearing-DMT-for-Fiber-Optic-ISAC/releases/tag/v1.0.0) and extract the two raw CSV recordings.
 
 1. Place the two CSV files beside [`DMT_DAS_CP_RX_LOAOM_AWGBPDR1.m`](DMT_DAS_CP_RX_LOAOM_AWGBPDR1.m). Keep the [reference MAT file](DMT_ISAC_CP_TX_R1_output/DMT_ISAC_CP_TX_R1_5200m_213blk_256MHzBW_0MHzIF_1600MSa_receiver_reference.mat) in `DMT_ISAC_CP_TX_R1_output/`.
 2. Set the MATLAB Current Folder to the script directory and run the script for recording 1.
